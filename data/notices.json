@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-01T14:20:04.888Z",
-  "checked_at": "2026-12-01T14:20:04.888Z",
+  "updated_at": "2026-12-01T20:17:18.920Z",
+  "checked_at": "2026-12-01T20:17:18.920Z",
   "errors": {},
   "items": [
     {
@@ -120,9 +120,9 @@
       ]
     },
     {
-      "id": "tuk-0cf9f13d6fcae7f1b4",
-      "title": "[대학공유협력센터] 2026 지역사회참여(CE 교과) 수강후기 공모전 접수 안내(~12.1)",
-      "category": "공모전",
+      "id": "tuk-a69541c433368f16e3",
+      "title": "2026학년도 동계방학(계절학기) 사회봉사교과목 수강신청 안내(이수자 장학금 50만원 지급)",
+      "category": "대외활동",
       "type": "notice",
       "date": "2026-11-27",
       "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
@@ -143,9 +143,9 @@
       ]
     },
     {
-      "id": "tuk-a69541c433368f16e3",
-      "title": "2026학년도 동계방학(계절학기) 사회봉사교과목 수강신청 안내(이수자 장학금 50만원 지급)",
-      "category": "대외활동",
+      "id": "tuk-0cf9f13d6fcae7f1b4",
+      "title": "[대학공유협력센터] 2026 지역사회참여(CE 교과) 수강후기 공모전 접수 안내(~12.1)",
+      "category": "공모전",
       "type": "notice",
       "date": "2026-11-27",
       "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
