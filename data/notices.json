@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-02T02:27:57.944Z",
-  "checked_at": "2026-12-02T02:27:57.944Z",
+  "updated_at": "2026-12-02T08:42:04.657Z",
+  "checked_at": "2026-12-02T08:42:04.657Z",
   "errors": {},
   "items": [
     {
@@ -13,6 +13,52 @@
       "url": "https://tukorea.ac.kr/bbs/tukorea/1118/155254/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
       "source": "한국공학대학교 비교과공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-5246e445a09af8ad45",
+      "title": "2026학년도 2학기 기말고사 부정행위 관련 유의사항 안내",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-02",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-c7a7d0546f7558f2f7",
+      "title": "[현장실습지원센터] &apos;26-겨울학기 TU인턴십(현장실습) 참여 기업 안내(12. 02. 15시 기준)",
+      "category": "취업·인턴",
+      "type": "notice",
+      "date": "2026-12-02",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
       "majors": [
         "전체"
       ],
