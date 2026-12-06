@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-06T13:14:45.829Z",
-  "checked_at": "2026-12-06T13:14:45.829Z",
+  "updated_at": "2026-12-06T19:07:41.244Z",
+  "checked_at": "2026-12-06T19:07:41.245Z",
   "errors": {},
   "items": [
     {
@@ -488,12 +488,12 @@
       ]
     },
     {
-      "id": "tuk-8211981a9b974d3cc8",
-      "title": "2026학년도 2학기 꿈지원장학금 신청 안내",
+      "id": "tuk-b6052a10668f8553a6",
+      "title": "2027학년도 1학기 1차 국가근로장학금 학생신청기간 안내",
       "category": "교내장학금",
       "type": "notice",
       "date": "2026-11-23",
-      "url": "https://tukorea.ac.kr/bbs/tukorea/374/154983/artclView.do",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/374/155001/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
       "source": "한국공학대학교 장학공지",
       "majors": [
@@ -511,12 +511,12 @@
       ]
     },
     {
-      "id": "tuk-b6052a10668f8553a6",
-      "title": "2027학년도 1학기 1차 국가근로장학금 학생신청기간 안내",
+      "id": "tuk-8211981a9b974d3cc8",
+      "title": "2026학년도 2학기 꿈지원장학금 신청 안내",
       "category": "교내장학금",
       "type": "notice",
       "date": "2026-11-23",
-      "url": "https://tukorea.ac.kr/bbs/tukorea/374/155001/artclView.do",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/374/154983/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
       "source": "한국공학대학교 장학공지",
       "majors": [
