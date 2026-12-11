@@ -1,9 +1,147 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-10T22:46:00.694Z",
-  "checked_at": "2026-12-10T22:46:00.694Z",
+  "updated_at": "2026-12-11T15:08:44.447Z",
+  "checked_at": "2026-12-11T15:08:44.447Z",
   "errors": {},
   "items": [
+    {
+      "id": "tuk-19a4b97d0db582302e",
+      "title": "2026학년도 2학기 국가장학금2유형 지급 안내",
+      "category": "교외장학금",
+      "type": "notice",
+      "date": "2026-12-11",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/374/155494/artclView.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 장학공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-e6a1e1f4574fbe8022",
+      "title": "★추가모집(12.16)★[커뮤니케이션교육센터] 2026 동계방학 집중영어캠프(반일반) 안내",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-11",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/1118/155486/artclView.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 비교과공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-38338a2311dfa26c86",
+      "title": "[교수학습개발센터] 📢 2026학년도 학습역량 강화 프로그램 참여후기 공모전 안내",
+      "category": "공모전",
+      "type": "notice",
+      "date": "2026-12-11",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/1118/155471/artclView.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 비교과공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-fd0564634a8f7610e9",
+      "title": "2026학년도 교내 6차 어학자격시험(01.08) 안내",
+      "category": "자격증",
+      "type": "notice",
+      "date": "2026-12-11",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-d43ef22e3088f197bc",
+      "title": "[IR센터] 2026 교육성과 통합진단 기념품 당첨자 발표 및 수령 안내",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-11",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-691d3de98b83a04e85",
+      "title": "[교수학습개발센터] 2026-동계학기 K-MOOC 공개강의 수강 안내",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-11",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
     {
       "id": "tuk-5875a69ed0244d0f4d",
       "title": "[학사경고자 대상] 2026년 동계 동기향상 집단상담 프로그램(고백 프로그램)",
@@ -1247,29 +1385,6 @@
       ]
     },
     {
-      "id": "tuk-2138eed06d2616e086",
-      "title": "2026년 대학생 봉사자 연계 아동돌봄 지원사업(겨울방학) 참여 대학생 모집 안내",
-      "category": "교내장학금",
-      "type": "notice",
-      "date": "2026-11-10",
-      "url": "https://tukorea.ac.kr/bbs/tukorea/374/154759/artclView.do",
-      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
-      "source": "한국공학대학교 장학공지",
-      "majors": [
-        "전체"
-      ],
-      "grades": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "tags": [
-        "학교 공식 공지",
-        "지원조건 확인"
-      ]
-    },
-    {
       "id": "tuk-1ffc89f9cba120c1a4",
       "title": "[미래대학] 2026학년도 융합전공 TUgather 우수수기 공모 계획(안)",
       "category": "대외활동",
@@ -1301,6 +1416,29 @@
       "url": "https://tukorea.ac.kr/bbs/tukorea/1118/154736/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
       "source": "한국공학대학교 비교과공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-2138eed06d2616e086",
+      "title": "2026년 대학생 봉사자 연계 아동돌봄 지원사업(겨울방학) 참여 대학생 모집 안내",
+      "category": "교내장학금",
+      "type": "notice",
+      "date": "2026-11-10",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/374/154759/artclView.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 장학공지",
       "majors": [
         "전체"
       ],
@@ -1853,29 +1991,6 @@
       "url": "https://tukorea.ac.kr/bbs/tukorea/374/154360/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
       "source": "한국공학대학교 장학공지",
-      "majors": [
-        "전체"
-      ],
-      "grades": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "tags": [
-        "학교 공식 공지",
-        "지원조건 확인"
-      ]
-    },
-    {
-      "id": "tuk-38338a2311dfa26c86",
-      "title": "[교수학습개발센터] 📢 2026학년도 학습역량 강화 프로그램 참여후기 공모전 안내",
-      "category": "공모전",
-      "type": "notice",
-      "date": "2026-10-27",
-      "url": "https://tukorea.ac.kr/bbs/tukorea/1118/154351/artclView.do",
-      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
-      "source": "한국공학대학교 비교과공지",
       "majors": [
         "전체"
       ],
