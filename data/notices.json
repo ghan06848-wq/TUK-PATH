@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-17T22:06:31.796Z",
-  "checked_at": "2026-12-17T22:06:31.796Z",
+  "updated_at": "2026-12-18T05:25:14.804Z",
+  "checked_at": "2026-12-18T05:25:14.804Z",
   "errors": {},
   "items": [
     {
@@ -10,6 +10,52 @@
       "category": "대외활동",
       "type": "notice",
       "date": "2026-12-24",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-a3e1c60814e0e59577",
+      "title": "[학생상담센터] 엔젤 멘토양성 프로그램 모집 안내",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-18",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/1118/155639/artclView.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 비교과공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-62d1f90fbc210c095f",
+      "title": "2027학년도 1학기 교과시간표 안내 및 수강신청 제도 변경",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-18",
       "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
       "source": "한국공학대학교 학사공지",
