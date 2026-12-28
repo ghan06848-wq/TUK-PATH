@@ -1,9 +1,55 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-28T06:36:33.409Z",
-  "checked_at": "2026-12-28T06:36:33.409Z",
+  "updated_at": "2026-12-28T22:29:06.844Z",
+  "checked_at": "2026-12-28T22:29:06.844Z",
   "errors": {},
   "items": [
+    {
+      "id": "tuk-d13e20a942c5bdd30d",
+      "title": "2027년도 1학기 학자금대출 일정 및 특별추천 안내",
+      "category": "교내장학금",
+      "type": "notice",
+      "date": "2026-12-28",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/374/155815/artclView.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 장학공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
+    {
+      "id": "tuk-633c7f33df75e54708",
+      "title": "[학사운영팀] 증명서 발급 일시중단 안내(12. 30. 00:00~03:00)",
+      "category": "대외활동",
+      "type": "notice",
+      "date": "2026-12-28",
+      "url": "https://haksa.tukorea.ac.kr/haksa/2996/subview.do",
+      "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
+      "source": "한국공학대학교 학사공지",
+      "majors": [
+        "전체"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tags": [
+        "학교 공식 공지",
+        "지원조건 확인"
+      ]
+    },
     {
       "id": "tuk-6dec72196810dcb5f0",
       "title": "2026년 TU 가치예산 공모 안내(~2026.12.24.)",
@@ -1385,14 +1431,14 @@
       ]
     },
     {
-      "id": "tuk-8211981a9b974d3cc8",
-      "title": "2026학년도 2학기 꿈지원장학금 신청 안내",
-      "category": "교내장학금",
+      "id": "tuk-590a46941e0b58f5b1",
+      "title": "[커뮤니케이션교육센터] 2026 동계방학 토익향상캠프1,2(종일반/반일반) 안내",
+      "category": "대외활동",
       "type": "notice",
       "date": "2026-11-23",
-      "url": "https://tukorea.ac.kr/bbs/tukorea/374/154983/artclView.do",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/1118/154985/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
-      "source": "한국공학대학교 장학공지",
+      "source": "한국공학대학교 비교과공지",
       "majors": [
         "전체"
       ],
@@ -1408,14 +1454,14 @@
       ]
     },
     {
-      "id": "tuk-590a46941e0b58f5b1",
-      "title": "[커뮤니케이션교육센터] 2026 동계방학 토익향상캠프1,2(종일반/반일반) 안내",
-      "category": "대외활동",
+      "id": "tuk-8211981a9b974d3cc8",
+      "title": "2026학년도 2학기 꿈지원장학금 신청 안내",
+      "category": "교내장학금",
       "type": "notice",
       "date": "2026-11-23",
-      "url": "https://tukorea.ac.kr/bbs/tukorea/1118/154985/artclView.do",
+      "url": "https://tukorea.ac.kr/bbs/tukorea/374/154983/artclView.do",
       "description": "학교 공식 공개 게시판에 등록된 공지입니다. 신청 자격과 접수 기간은 원문에서 확인해 주세요.",
-      "source": "한국공학대학교 비교과공지",
+      "source": "한국공학대학교 장학공지",
       "majors": [
         "전체"
       ],
